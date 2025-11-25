@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title id="page-title">Agent — Profile Landing Page</title> <!-- page title -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+
+      <!--LOGO & BRANDING SECTION--> 
+      <div class="brand">
+        <div class="logo" id="logo-initial">RP</div> <!-- logo initials -->
+        <div class="brand-info">         
+          <div id="brand-name" style="font-weight:700;color:rgb(255, 255, 255)">Riley Park — Realtor</div> <!-- brand name -->
+          <div id="brand-tagline" style="font-size:13px;color:var(--bg)">Austin, TX • Luxury & Family Homes</div> <!-- tagline -->
+        </div>
+      </div>
+      
+      <nav class="nav">
+        <a href="#listings">Listings</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="primary">Contact</a>
+        <!-- <a href="#" class="cta">Book a Call</a> -->
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Agent hero">
+      <!-- === HERO LEFT SIDE === -->
+        <div class="hero-left">
+          <div class="badges" id="badges-container"></div>
+        
+
+          <h1 id="hero-tagline">
+            Helping families find their perfect Austin home — quickly, calmly, confidently.
+          </h1>
+
+          <div class="sub" id="hero-subtagline">
+            Local market expert with a design-forward approach to home staging and targeted marketing.
+            I lead strategy so you make the right move with confidence.
+          </div>
+
+          <div class="cta-row">
+            <a href="#contact" class="cta">Get a Free Valuation</a>
+            <a href="#listings" class="secondary">View Listings</a>
+          </div>
+        </div>
+
+        <!-- === HERO RIGHT SIDE === -->
+        <aside id="about" class="hero-right" aria-label="Agent card">
+          <div class="agent-card">
+            <div class="agent-photo">
+              <img id="profile-image" src="IMAGES/agent-profile-photo.jpg" alt="Agent photo">
+            </div>
+            <div class="agent-meta">
+              <h3 id="agent-name">Riley Park</h3>
+                <p id="agent-title">Realtor® — Austin Area Specialist</p>
+                <p id="agent-bio" style="margin-top:8px;font-size:13px;color: #a0a0a0;">
+                  "I treat every listing as a story — and every buyer as a protagonist."
+                </p>
+            </div>
+          
+
+            <div style="margin-top:14px">
+              <div style="font-size:13px;color:var(--bg)">Contact</div>
+                <div style="display:flex;gap:8px;margin-top:8px;align-items:center;flex-wrap:wrap;">
+                  <a href="tel:+11234567890" class="badge" id="phone">+1 (123) 456-7890</a>
+                  <a href="mailto:riley@realtypages.example" class="badge" id="contact-email">Email</a>
+                </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- === STATS SECTION === -->
+      <section class="agent-stats">
+        <div class="stats" id="stats-container" role="list"></div>
+      </section>
+
+      <!-- === LISTINGS SECTION === -->
+      <section id="listings" class="section">
+        <h2>Featured Listings</h2>
+        <div class="listings" id="listings-container"></div>
+      </section>
+      
+      <!-- === SERVICES SECTION === -->
+      <section id="offerings" class="section">
+        <h2>What I Offer</h2>
+        <div id="offerings-container" style="display:flex;gap:12px;flex-wrap:wrap"></div>
+      </section>
+
+      <!-- === TESTIMONIALS SECTION === -->
+      <section id="testimonials" class="section">
+        <h2>Client Testimonials</h2>
+        <div class="testimonial-slider">
+          <button class="slide-btn prev" aria-label="Previous testimonial">‹</button>
+          <div class="testimonial-track" id="testimonial-track"></div>
+          <button class="slide-btn next" aria-label="Next testimonial">›</button>
+        </div>
+      </section>
+
+
+      <section id="contact" class="section">
+        <h2 id="contact-title" >Contact & Bookings</h2>
+        <div id="contact-info">
+          <p id="contact-intro"></p>
+          <div id="contact-links">
+            <a class="badge" id="contact-whatsapp" href="#" target="_blank">WhatsApp</a>
+            <a class="badge" id="contact-schedule" href="#" target="_blank">Schedule Call</a>
+          </div>
+
+          <div id="office-info" style="margin-top:18px;">
+            <h3 style="color:rgb(255, 255, 255);margin-bottom:10px">Office</h3>
+            <div id="office-address" style="font-size:14px;color:var(--bg)"></div>
+            <div id="office-brokerage" style="margin-top:8px;font-size:13px;color:var(--bg)"></div>
+          </div>
+        </div>
+
+
+          <form onsubmit="handleSubmit(event)">
+            <label for="name">Full name</label>
+            <input id="name" name="name" placeholder="e.g., Sarah Adams" required>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@mail.com" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your needs"></textarea>
+
+            <button type="submit" class="send">Send Message</button>
+          </form>
+      </section>
+
+    </main>
+
+    <footer>
+      <div id="footer-text" style="font-size:13px;color:var(--muted)"></div>
+      <div id="footer-socials" class="socials"></div>
+    </footer>
+
+  </div>
+
+  <script src="config.json"></script>
+  <script src="JS/main.js"></script>
+</body>
+</html>

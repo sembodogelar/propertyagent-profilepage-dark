@@ -1,0 +1,113 @@
+{
+    "page-title": "Riley Park Page",
+    "logo-initial": "RP",
+    "brand_name": "Riley Park — Real Estate Agent",
+    "brand_tagline": "Austin, TX • Residential & Commercial Properties",
+    "hero_tagline": "Helping families find their perfect Austin home — quickly, calmly, confidently.",
+    "hero_subtagline": "Local market expert with a design-forward approach to home staging and targeted marketing. I lead strategy so you make the right move with confidence.",
+
+    "agent_name": "Riley Park",
+    "agent_title": "Austin Real Estate Expert",
+    "bio": "Helping families find their dream home in Austin with passion and expertise.",
+    "profile_image": "IMAGES/agent-profile-photo.jpg",
+
+    "phone": "+1 (123) 456-7890",
+    "email": "riley@domain.com",
+
+    "badges": ["Top Agent 2024", "NAR Member", "25+ Sold", "Luxury Certified"],
+    
+    
+    "stats": [
+        {
+            "count": "25+",
+            "label": "Homes Sold"
+        },
+        {
+            "count": "4.9",
+            "label": "Client Rating"
+        },
+        {
+            "count": "8",
+            "label": "Years Experience"
+        },
+        {
+            "count": "100+",
+            "label": "Happy Clients"
+        }
+
+    ],
+
+    "listings": [
+        {
+            "image": "IMAGES/feature-listing1.jpg",
+            "title": "Modern Semi Studio — Hyde Park",
+            "price": "$525,000",
+            "meta": "4 bed • 3 bath • 2,650 sqft"
+        },
+        {
+            "image": "IMAGES/feature-listing2.jpg",
+            "title": "Contemporary Bungalow — Zilker",
+            "price": "$1,050,000",
+            "meta": "3 bed • 2 bath • 1,820 sqft"
+        },
+        {
+            "image": "IMAGES/feature-listing3.jpg",
+            "title": "Luxury Townhome — Downtown",
+            "price": "$1,295,000",
+            "meta": "3 bed • 2.5 bath • 2,050 sqft"
+        }
+    ],
+
+    "offerings": [
+        "Buyer Representation",
+        "Seller Strategy & Valuation",
+        "Staging & Visual Marketing",
+        "Negotiation & Transaction Management"
+    ],
+
+    "testimonials": [
+        {
+            "quote": "Riley made selling our home stress-free and even fun. Her strategy got us 3 offers in 48 hours!",
+            "client": "The Martinez Family"
+        },
+        {
+            "quote": "As first-time buyers, we were nervous — but Riley guided us every step with confidence and care.",
+            "client": "Alex & Jordan"
+        },
+        {
+            "quote": "I’ve worked with several agents before, but Riley’s marketing approach was on another level.",
+            "client": "Chris P."
+        }
+    ],
+
+    "contactSection": {
+        "enabled": true,
+        "title": "Contact & Bookings",
+        "introText": "Let's connect! Use WhatsApp for fast replies or book a 20-minute intro call.",
+        "whatsapp": {
+            "enabled": true,
+            "label": "WhatsApp",
+            "link": "https://wa.me/11234567890"
+        },
+        "schedule": {
+        "enabled": true,
+        "label": "Schedule Call",
+        "link": "#"
+        },
+        "office": {
+            "showOffice": true,
+            "address": "123 Realty Ave, Austin, TX 78701",
+            "brokerage": "Ray White Realty"
+        }
+    },
+
+
+    "footer": {
+        "text": "© 2025 Riley Park • Licensed Realtor",
+        "socials": [
+            { "name": "Instagram", "url": "https://instagram.com/rileypark" },
+            { "name": "LinkedIn", "url": "https://linkedin.com/in/rileypark" },
+            { "name": "Zillow", "url": "https://zillow.com/profile/rileypark" }
+    ]
+    }
+}
